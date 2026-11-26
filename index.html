@@ -82,6 +82,7 @@
     #page-home .page-bg      { background-image: url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1600&q=80'); }
     #page-servicios .page-bg { background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80'); }
     #page-nosotros .page-bg  { background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80'); }
+    #page-capacitacion .page-bg { background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80'); }
     #page-recursos .page-bg  { background-image: url('https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=1600&q=80'); }
     #page-ats .page-bg       { background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80'); }
     #page-libros .page-bg    { background-image: url('https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=1600&q=80'); }
@@ -190,6 +191,13 @@
     .book-author { font-size: 13px; color: var(--blue); margin-bottom: 1.5rem; letter-spacing: 0.02em; }
     .book-info > p { font-size: 14px; color: var(--text-muted); line-height: 1.85; font-weight: 300; margin-bottom: 1.5rem; max-width: 520px; }
 
+    /* ── CAPACITACIÓN ── */
+    .cap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    .cap-dc3 { background: var(--bg-2); border: 1px solid rgba(42,170,222,0.3); border-radius: 4px; padding: 2rem; }
+    .cap-dc3 .service-icon { margin-bottom: 1rem; }
+    .cap-dc3 h3 { font-size: 18px; font-weight: 400; color: #fff; margin-bottom: 0.6rem; }
+    .cap-dc3 p { font-size: 13px; color: var(--text-muted); line-height: 1.75; font-weight: 300; }
+
     /* ── CONTACT ── */
     .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 5rem; }
     .contact-info h3 { font-size: 20px; font-weight: 300; color: #fff; margin-bottom: 1rem; }
@@ -241,7 +249,7 @@
     @media (max-width: 1100px) {
       .nav-link { padding: 0 0.7rem; }
     }
-    @media (max-width: 860px) {
+    @media (max-width: 1000px) {
       .nav-links, .nav-cta { display: none; }
       .nav-hamburger { display: block; }
     }
@@ -250,6 +258,7 @@
       .about-grid, .contact-grid, .recursos-grid { grid-template-columns: 1fr; gap: 2.5rem; }
       .recursos-cta { flex-direction: column; }
       .ats-audience, .ats-pricing { grid-template-columns: 1fr; }
+      .cap-grid { grid-template-columns: 1fr; gap: 2.5rem; }
       .book { grid-template-columns: 1fr; gap: 2.5rem; }
       .book-cover { max-width: 280px; }
     }
@@ -318,6 +327,7 @@
       <nav class="nav-links">
         <button class="nav-link" data-page="servicios" onclick="showPage('servicios')">Servicios</button>
         <button class="nav-link" data-page="nosotros" onclick="showPage('nosotros')">Nosotros</button>
+        <button class="nav-link" data-page="capacitacion" onclick="showPage('capacitacion')">Capacitación</button>
         <button class="nav-link" data-page="recursos" onclick="showPage('recursos')">Recursos</button>
         <button class="nav-link" data-page="ats" onclick="showPage('ats')">ATS</button>
         <button class="nav-link" data-page="libros" onclick="showPage('libros')">Libros</button>
@@ -333,6 +343,7 @@
     <nav class="nav-mobile" id="mobileMenu">
       <button onclick="showPage('servicios');closeMenu()">Servicios</button>
       <button onclick="showPage('nosotros');closeMenu()">Nosotros</button>
+      <button onclick="showPage('capacitacion');closeMenu()">Capacitación</button>
       <button onclick="showPage('recursos');closeMenu()">Recursos</button>
       <button onclick="showPage('ats');closeMenu()">ATS</button>
       <button onclick="showPage('libros');closeMenu()">Libros</button>
@@ -444,6 +455,76 @@
           <div class="diff-item"><h4>Administración del talento</h4><p>Herramientas y procesos para atraer, desarrollar y retener al capital humano de tu empresa.</p></div>
           <div class="diff-item"><h4>Bienestar organizacional</h4><p>Diagnóstico y acciones concretas para mejorar el clima laboral y la salud psicosocial de tu equipo.</p></div>
         </div>
+      </div>
+    </div>
+    <div class="footer-bar"><div class="footer-inner">
+      <div class="footer-logo"><svg viewBox="0 0 40 40" fill="none"><polygon points="20,2 36,12 36,28 20,38 4,28 4,12" fill="rgba(184,228,245,0.1)" stroke="#2AAADE" stroke-width="1"/><polygon points="20,2 36,12 20,18" fill="#2AAADE" opacity="0.7"/><polygon points="20,18 36,28 20,38" fill="#0F5070" opacity="0.7"/></svg><span>Vernet Asociados</span></div>
+      <div class="footer-copy">© 2026 Vernet Asociados · <button onclick="showPage('privacidad')" style="background:none;border:none;font-size:11px;color:var(--text-dim);cursor:pointer;text-decoration:underline;font-family:'DM Sans',sans-serif;">Aviso de privacidad</button></div>
+    </div></div>
+  </div>
+
+  <!-- PAGE: CAPACITACION -->
+  <div class="page" id="page-capacitacion">
+    <div class="page-bg"></div>
+    <div class="inner-page">
+      <div class="page-header">
+        <div class="eyebrow">Capacitación NOM-035-STPS-2018</div>
+        <h2>Capacitación en NOM-035<br>con constancia DC-3</h2>
+        <p>Capacitamos a tu personal en prevención de factores de riesgo psicosocial y entregamos a cada participante su constancia DC-3 avalada por la STPS.</p>
+        <div class="ats-actions">
+          <button class="btn-primary" onclick="showPage('contacto')">
+            Solicitar cotización
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+          <button class="btn-outline" onclick="window.open('https://wa.me/522221529382?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20capacitaci%C3%B3n%20NOM-035%20con%20DC-3','_blank')">WhatsApp</button>
+        </div>
+      </div>
+      <hr class="section-divider"/>
+
+      <div class="cap-grid">
+        <div class="about-text">
+          <h3>¿Qué aprende tu equipo?</h3>
+          <p>Un programa enfocado en que tus colaboradores conozcan la norma, identifiquen los riesgos psicosociales y sepan cómo actuar.</p>
+          <ul class="enfoque-list">
+            <li>Qué es la NOM-035 y a quién aplica</li>
+            <li>Factores de riesgo psicosocial</li>
+            <li>Entorno organizacional favorable</li>
+            <li>Acontecimientos traumáticos severos</li>
+            <li>Política de prevención y mecanismos de queja</li>
+            <li>Obligaciones del patrón y de los trabajadores</li>
+          </ul>
+        </div>
+        <div class="cap-dc3">
+          <div class="service-icon"><svg viewBox="0 0 18 18" fill="none"><rect x="2.5" y="2" width="13" height="14" rx="1.5" stroke="#2AAADE" stroke-width="1.2"/><path d="M5.5 6h7M5.5 9h7M5.5 12h3.5" stroke="#2AAADE" stroke-width="1.2" stroke-linecap="round"/><path d="M11 12.5l1.2 1.2 2.3-2.3" stroke="#2AAADE" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Constancia DC-3 avalada por la STPS</h3>
+          <p>Cada participante recibe su DC-3, la constancia de competencias o habilidades laborales que la STPS reconoce como evidencia de capacitación. Te sirve para cumplir tu plan de capacitación, tenerla en el expediente del trabajador y presentarla en inspecciones.</p>
+        </div>
+      </div>
+
+      <div class="ats-section-title">Beneficios para tu empresa</div>
+      <div class="ats-pricing">
+        <div class="diff-item"><h4>Cumplimiento normativo</h4><p>Atiendes las obligaciones de capacitación y difusión que marca la NOM-035 ante la STPS.</p></div>
+        <div class="diff-item"><h4>Evita multas</h4><p>Cuentas con la evidencia documental que se solicita en una inspección laboral.</p></div>
+        <div class="diff-item"><h4>Mejor entorno laboral</h4><p>Tu equipo identifica y previene los riesgos psicosociales en su día a día.</p></div>
+      </div>
+
+      <div class="ats-section-title">Cómo trabajamos</div>
+      <div class="process-list">
+        <div class="process-step"><div class="ps-num">01</div><div class="ps-body"><h3>Cotización</h3><p>Nos dices cuántos colaboradores capacitar y armamos la propuesta para tu empresa.</p></div></div>
+        <div class="process-step"><div class="ps-num">02</div><div class="ps-body"><h3>Capacitación</h3><p>Impartimos el curso con contenido práctico y aplicado a la realidad de tu organización.</p></div></div>
+        <div class="process-step"><div class="ps-num">03</div><div class="ps-body"><h3>Evaluación</h3><p>Verificamos el aprendizaje de cada participante.</p></div></div>
+        <div class="process-step"><div class="ps-num">04</div><div class="ps-body"><h3>Entrega de DC-3</h3><p>Entregamos la constancia DC-3 de cada participante, lista para tu expediente.</p></div></div>
+      </div>
+
+      <div class="recursos-cta" style="margin-top:3rem;">
+        <div class="recursos-cta-text">
+          <h3>Capacita a tu equipo y obtén tu DC-3</h3>
+          <p>Cuéntanos cuántos colaboradores tienes y te enviamos una cotización.</p>
+        </div>
+        <button class="btn-primary" onclick="showPage('contacto')">
+          Solicitar cotización
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
       </div>
     </div>
     <div class="footer-bar"><div class="footer-inner">
@@ -741,7 +822,7 @@
               <option>Evaluación NOM 035</option>
               <option>Diagnóstico organizacional</option>
               <option>Desarrollo organizacional</option>
-              <option>Capacitación</option>
+              <option>Capacitación NOM-035 con DC-3</option>
               <option>Evaluación de clima organizacional</option>
               <option>Recursos electrónicos / Suscripción</option>
               <option>ATS Tracker (demo o prueba gratis)</option>
